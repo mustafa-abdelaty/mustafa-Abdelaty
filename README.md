@@ -42,7 +42,7 @@ work from data preprocessing to training and deployment.
 
 ## 📚 Currently Learning
 
-- Advanced NLP
+- NLP
 - Transformers
 - Large Language Models
 - Software Engineering
